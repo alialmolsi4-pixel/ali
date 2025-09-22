@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع شخصي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">انور علي احمد الملصي</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showSection('home')"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="#" onclick="showSection('about')"><i class="fas fa-user-circle"></i> من أنا</a></li>
+            <li><a href="#" onclick="showSection('services')"><i class="fas fa-tools"></i> خدماتي</a></li>
+            <li><a href="#" onclick="showSection('portfolio')"><i class="fas fa-briefcase"></i> أعمالي</a></li>
+            <li><a href="#" onclick="showSection('contact')"><i class="fas fa-envelope"></i> تواصل</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="section hero active">
+        <div class="hero-content">
+            <h1>مرحباً، أنا انور</h1>
+            <p>مطور ويب مبدع، أحول الأفكار إلى واقع رقمي متكامل.</p>
+            <a href="#" onclick="showSection('contact')" class="btn">تواصل معي</a>
+        </div>
+    </section>
+
+    <section id="about" class="section hidden">
+        <div class="section-content">
+            <h2><i class="fas fa-user-circle icon-heading"></i> من أنا</h2>
+            <p>أنا انور، مطور ويب شغوف بخلق تجارب رقمية مميزة. لدي خبرة سنة في بناء وتصميم المواقع، وأسعى دائمًا لتقديم حلول مبتكرة وعملية. أعمل على تطوير مهاراتي باستمرار لأواكب أحدث التقنيات في عالم الويب.</p>
+            <div class="skills-list">
+                <span class="skill-item"><i class="fab fa-html5"></i> HTML5</span>
+                <span class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+                <span class="skill-item"><i class="fab fa-js-square"></i> JavaScript</span>
+                <span class="skill-item"><i class="fab fa-react"></i> ReactJS</span>
+                <span class="skill-item"><i class="fab fa-node-js"></i> NodeJS</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-light hidden">
+        <div class="section-content">
+            <h2><i class="fas fa-tools icon-heading"></i> خدماتي</h2>
+            <div class="services-grid">
+                <a href="#" class="service-item" onclick="showServiceContent('web-dev')">
+                    <i class="fas fa-laptop-code icon-service"></i>
+                    <h3>تطوير المواقع</h3>
+                    <p>بناء مواقع إلكترونية متجاوبة وسريعة تناسب جميع الأجهزة.</p>
+                </a>
+                <a href="#" class="service-item" onclick="showServiceContent('ux-ui')">
+                    <i class="fas fa-drafting-compass icon-service"></i>
+                    <h3>تصميم UX/UI</h3>
+                    <p>تصميم واجهات مستخدم جذابة وسهلة الاستخدام.</p>
+                </a>
+                <a href="#" class="service-item" onclick="showServiceContent('database')">
+                    <i class="fas fa-database icon-service"></i>
+                    <h3>إدارة قواعد البيانات</h3>
+                    <p>إنشاء وإدارة قواعد بيانات آمنة وفعالة.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section hidden">
+        <div class="section-content">
+            <h2><i class="fas fa-briefcase icon-heading"></i> معرض أعمالي</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/400x300/2c3e50/fff?text=Social+Media+App" alt="تطبيق تواصل اجتماعي">
+                    <p>تطبيق تواصل اجتماعي: تصميم وتطوير منصة تفاعلية للمستخدمين.</p>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/400x300/2c3e50/fff?text=E-commerce+Website" alt="موقع تجارة إلكترونية">
+                    <p>موقع تجارة إلكترونية: إنشاء متجر إلكتروني كامل مع نظام دفع آمن.</p>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/400x300/2c3e50/fff?text=Personal+Blog" alt="مدونة شخصية">
+                    <p>مدونة شخصية: تصميم وتطوير مدونة احترافية لعرض المحتوى.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light hidden">
+        <div class="section-content">
+            <h2><i class="fas fa-envelope icon-heading"></i> تواصل معي</h2>
+            <p>للتواصل أو لطلب عرض سعر، يرجى إرسال بريد إلكتروني على:</p>
+            <a href="mailto:your_email@example.com" class="contact-email">your_email@example.com</a>
+        </div>
+    </section>
+
+    <div id="service-content-container" class="section-content external-page hidden">
+        <a href="#" class="btn-back" onclick="showSection('services')">
+            <i class="fas fa-arrow-right"></i> العودة للخدمات
+        </a>
+        <div id="service-content"></div>
+    </div>
+    
+    <div id="web-dev-content" class="service-text hidden">
+        <h1>تطوير المواقع</h1>
+        <p>أقدم خدمات تطوير مواقع ويب كاملة، بدءاً من التخطيط والتصميم وصولاً إلى البرمجة والإطلاق. أركز على بناء مواقع سريعة، متجاوبة مع جميع الأجهزة (Responsive)، وسهلة الاستخدام (User-Friendly). أعمل مع أحدث التقنيات مثل HTML5, CSS3, JavaScript, و ReactJS لضمان الحصول على أفضل أداء وأعلى جودة لمشروعك.</p>
+    </div>
+    
+    <div id="ux-ui-content" class="service-text hidden">
+        <h1>تصميم UX/UI</h1>
+        <p>تصميم تجربة المستخدم (UX) وواجهة المستخدم (UI) هو جوهر أي مشروع ناجح. أعمل على فهم احتياجات المستخدمين لتصميم واجهات جذابة وبديهية، مما يضمن تجربة سلسة وممتعة. تشمل خدماتي تصميم الواجهات، إنشاء النماذج الأولية (prototyping)، واختبار قابلية الاستخدام.</p>
+    </div>
+    
+    <div id="database-content" class="service-text hidden">
+        <h1>إدارة قواعد البيانات</h1>
+        <p>أقدم حلولاً كاملة لإدارة قواعد البيانات، بما في ذلك التصميم، الإنشاء، الصيانة، وتأمين البيانات. أعمل مع أنظمة قواعد البيانات الشائعة مثل MySQL و PostgreSQL لضمان تخزين بياناتك بشكل آمن وفعال، مما يدعم أداء موقعك وسرعته.</p>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // إخفاء جميع الأقسام
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+                section.classList.add('hidden');
+            });
+            document.getElementById('service-content-container').classList.add('hidden');
+
+            // إظهار القسم المطلوب
+            document.getElementById(sectionId).classList.remove('hidden');
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        function showServiceContent(serviceId) {
+            // إخفاء جميع الأقسام الرئيسية
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+                section.classList.add('hidden');
+            });
+
+            // إظهار صفحة المحتوى الديناميكية
+            const container = document.getElementById('service-content-container');
+            const content = document.getElementById('service-content');
+            
+            container.classList.remove('hidden');
+            container.classList.add('active');
+
+            // نسخ محتوى الخدمة المطلوبة إلى الصفحة
+            let serviceTextContent;
+            if (serviceId === 'web-dev') {
+                serviceTextContent = document.getElementById('web-dev-content').innerHTML;
+            } else if (serviceId === 'ux-ui') {
+                serviceTextContent = document.getElementById('ux-ui-content').innerHTML;
+            } else if (serviceId === 'database') {
+                serviceTextContent = document.getElementById('database-content').innerHTML;
+            }
+            content.innerHTML = serviceTextContent;
+        }
+    </script>
+</body>
+</html>
